@@ -1,15 +1,20 @@
 "use client"
 
 import {useState} from "react"
+import { useParams }  from "next/navigation"
+
 
 export default function ProfilePage(){
     const [text,setText] = useState("")
 
+    const params = useParams()
+    const name = params.name
+
     function mostrarEsconderProfissao(){
-        if (text == "Meu nome é Gabriel, sou Desenvolvedor"){
+        if (text == `Este é o perfil de ${name}`){
             setText("")
         }else{
-            setText("Meu nome é Gabriel, sou Desenvolvedor")
+            setText(`Este é o perfil de ${name}`)
         }
 
     }

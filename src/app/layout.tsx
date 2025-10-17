@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
 
 
@@ -12,9 +12,15 @@ export default function RootLayout({ children }) {
   return (
     <html lang="pt-br">
       <body>
-        <header style={{ padding: 20, background: '#222', color: 'white' }}>
+        <header style={{ padding: 20, background: '#222', color: 'white',display:'flex',justifyContent:"space-between" }}>
           <h2>Meu Site com Next.js 🚀</h2>
+          <nav >
+            <Link href="/">Home</Link>
+            <Link href="/about">About</Link>
+            <Link href="/profile">Profile</Link>
+          </nav>
         </header>
+
         <main style={{ padding: 20 }}>{children}</main>
       </body>
     </html>

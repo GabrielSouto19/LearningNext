@@ -19,7 +19,6 @@ export default function ProfilePage(){
 
     }
 
-
     return (
         <>
             <button onClick={mostrarEsconderProfissao}>Mostrar Perfil</button>
